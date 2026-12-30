@@ -1,29 +1,18 @@
-# Hi, I'm Roman Tymosevych 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Roman Tymosevych, AI-Native Senior Software Engineer in Warsaw" src="./assets/header-light.svg" width="100%" />
+</picture>
 
-### Mobile engineer who thinks like an attacker and ships like a team of five.
+Senior Software Engineer at [Sigma Software](https://sigma.software) in Warsaw, owning mobile delivery on a React Native app after years in full-stack web, browser internals, and cybersecurity.
 
-I build mobile apps for a living. Before that I worked across the full stack, and as a security engineer and pentester I got paid to break things. Now I work AI-driven by default: agents are part of how I design, write, review and ship code.
+I run my own private AI software factory across Claude, Gemini, and other frontier models, and build [Hejko](https://hejko.app/en/) at home, a voice-first baby journal for iPhone, Android, and Apple Watch.
 
-<img align="right" width="420" alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=softer-sudo&theme=radical" />
+Most of my production code lives in private repositories (commercial apps, Hejko, and my private AI tooling). Public repositories on this account are small benchmarks, technical probes, and skill exercises.
 
-### 💻 About me
-
-- 📱 &nbsp; **Now:** mobile engineer
-- 🌐 &nbsp; **Before:** full-stack engineer, from the UI to the database
-- 🛡 &nbsp; **Also:** security engineer and pentester
-- 🤖 &nbsp; **Always:** maximally AI-driven
-
-<br clear="right" />
-
-### 🛠 Tech stack
-
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Claude Code](https://img.shields.io/badge/claude_code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
-<p align="center">
-  <img alt="Top languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=softer-sudo&theme=radical" />
-</p>
+| | |
+| :--- | :--- |
+| **Website** | [tymosevych.com](https://tymosevych.com) |
+| **Product** | [hejko.app](https://hejko.app/en/) (coming soon to the App Store and Google Play) |
+| **Credentials** | [Anthropic Claude Certified Architect: Foundations (CCA-F)](https://www.credly.com/badges/e4bf1a19-8b73-4048-a230-a531ce9dd5ba) · Master's in Cybersecurity |
+| **Contact** | [roman@tymosevych.com](mailto:roman@tymosevych.com) · [LinkedIn](https://www.linkedin.com/in/roman-tymosevych-/) |

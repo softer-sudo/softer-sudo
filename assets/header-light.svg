@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="Roman Tymosevych, AI-Native Senior Software Engineer in Warsaw">
+  <defs>
+    <pattern id="bp-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5E7EB" stroke-width="0.75" />
+    </pattern>
+    <clipPath id="bp-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="183" rx="8" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bp-clip-light)">
+    <rect width="880" height="184" fill="#FFFFFF" />
+    <rect width="880" height="184" fill="url(#bp-grid-light)" opacity="0.62" />
+    <rect x="0" y="0" width="5" height="184" fill="#1D4ED8" />
+
+    <line x1="36" y1="36" x2="844" y2="36" stroke="#D1D5DB" stroke-width="1" />
+    <line x1="36" y1="146" x2="844" y2="146" stroke="#D1D5DB" stroke-width="1" />
+    <path d="M844 31V41M839 36H849" stroke="#1D4ED8" stroke-width="1.35" />
+
+    <text x="36" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#6B7280" letter-spacing="0.8">TYMOSEVYCH.COM</text>
+    <text x="844" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#6B7280" letter-spacing="0.8">WARSAW, POLAND</text>
+
+    <text x="36" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0A0B0E" letter-spacing="-0.8">Roman Tymosevych</text>
+    <text x="36" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#4B5563">AI-Native Senior Software Engineer · Building Hejko</text>
+
+    <text x="36" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="500" fill="#4B5563" letter-spacing="0.5">AI SOFTWARE FACTORY · REACT NATIVE · FULL-STACK TYPESCRIPT · SECURITY ROOTS</text>
+    <text x="844" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" fill="#1D4ED8" letter-spacing="0.5">ANTHROPIC CCA-F</text>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="183" rx="8" fill="none" stroke="#D1D5DB" stroke-width="1" />
+</svg>

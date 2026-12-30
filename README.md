@@ -10,9 +10,23 @@ I run my own private AI software factory across Claude, Gemini, and other fronti
 
 Most of my production code lives in private repositories (commercial apps, Hejko, and my private AI tooling). Public repositories on this account are small benchmarks, technical probes, and skill exercises.
 
-| | |
-| :--- | :--- |
-| **Website** | [tymosevych.com](https://tymosevych.com) |
-| **Product** | [hejko.app](https://hejko.app/en/) (coming soon to the App Store and Google Play) |
-| **Credentials** | [Anthropic Claude Certified Architect: Foundations (CCA-F)](https://www.credly.com/badges/e4bf1a19-8b73-4048-a230-a531ce9dd5ba) · Master's in Cybersecurity |
-| **Contact** | [roman@tymosevych.com](mailto:roman@tymosevych.com) · [LinkedIn](https://www.linkedin.com/in/roman-tymosevych-/) |
+<table>
+  <tbody>
+    <tr>
+      <td><strong>Website</strong></td>
+      <td><a href="https://tymosevych.com">tymosevych.com</a></td>
+    </tr>
+    <tr>
+      <td><strong>Product</strong></td>
+      <td><a href="https://hejko.app/en/">hejko.app</a> (coming soon to the App Store and Google Play)</td>
+    </tr>
+    <tr>
+      <td><strong>Credentials</strong></td>
+      <td><a href="https://www.credly.com/badges/e4bf1a19-8b73-4048-a230-a531ce9dd5ba">Anthropic Claude Certified Architect: Foundations (CCA-F)</a> · Master's in Cybersecurity</td>
+    </tr>
+    <tr>
+      <td><strong>Contact</strong></td>
+      <td><a href="mailto:roman@tymosevych.com">roman@tymosevych.com</a> · <a href="https://www.linkedin.com/in/roman-tymosevych-/">LinkedIn</a></td>
+    </tr>
+  </tbody>
+</table>
